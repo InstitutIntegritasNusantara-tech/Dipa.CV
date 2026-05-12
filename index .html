@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - Arka Satya Andipa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-trail"></div>
+
+  <!-- LOADING SCREEN -->
+  <div id="loader">
+    <div class="loader-content">
+      <div class="loader-diamond">
+        <div class="diamond-top"></div>
+        <div class="diamond-bot"></div>
+      </div>
+      <p class="loader-name">Arka Satya Andipa</p>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-pct">0%</p>
+    </div>
+  </div>
+
+  <canvas id="webgl"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-logo">A<span>.</span>S<span>.</span>A</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projek</a></li>
+      <li><a href="#experience">Pengalaman</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+    <div class="nav-actions">
+      <!-- Dark/Light Toggle -->
+      <button id="theme-toggle" title="Toggle tema">🌙</button>
+      <a href="cv.pdf" download class="btn-cv">Download CV</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-label">✦ Frontend Developer</div>
+      <!-- Typing animation -->
+      <h1>Halo, saya<br><span class="highlight" id="typed-name"></span></h1>
+      <p>Membangun pengalaman web yang indah,<br>interaktif, dan berkesan.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn">Lihat Projek</a>
+        <a href="cv.pdf" download class="btn btn-outline">Download CV</a>
+      </div>
+      <!-- Share buttons -->
+      <div class="share-bar">
+        <span class="share-label">Share:</span>
+        <a class="share-btn" id="share-twitter" href="#" title="Share ke Twitter">𝕏</a>
+        <a class="share-btn" id="share-linkedin" href="#" title="Share ke LinkedIn">in</a>
+        <a class="share-btn" id="share-wa" href="#" title="Share ke WhatsApp">📱</a>
+        <button class="share-btn" id="share-copy" title="Copy link">🔗</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">12<span class="stat-plus">+</span></span><span class="stat-label">Projek Selesai</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3<span class="stat-plus">+</span></span><span class="stat-label">Tahun Pengalaman</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">8<span class="stat-plus">+</span></span><span class="stat-label">Klien Puas</span></div>
+      </div>
+      <div class="scroll-hint">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="about-wrapper">
+        <div class="about-text">
+          <div class="section-eyebrow">✦ Tentang Saya</div>
+          <h2 class="section-title">Passionate<br>Developer &<br>Designer</h2>
+          <p class="about-desc">Saya adalah seorang Frontend Developer yang passionate dalam membangun pengalaman web yang indah dan interaktif. Saya suka mengeksplorasi teknologi baru seperti Three.js, WebGL, dan animasi CSS.</p>
+          <p class="about-desc">Ketika tidak coding, saya suka desain UI, fotografi, dan belajar hal-hal baru di dunia teknologi.</p>
+          <div class="about-tags">
+            <span>Three.js</span><span>React</span><span>UI/UX</span><span>WebGL</span><span>Node.js</span><span>Figma</span>
+          </div>
+        </div>
+        <div class="skills-wrapper">
+          <h3 class="skills-title">Tech Stack</h3>
+          <div class="skill-bars">
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML & CSS</span><span class="skill-pct">95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>JavaScript</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Three.js</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>React</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>UI/UX Design</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="section-eyebrow">✦ Portofolio</div>
+      <h2 class="section-title">Projek Saya</h2>
+      <p class="section-sub">Beberapa hal yang pernah saya buat</p>
+      <div class="cards">
+        <div class="card" data-sound="hover">
+          <div class="card-number">01</div>
+          <div class="card-icon">🌐</div>
+          <h3>Portfolio 3D</h3>
+          <p>Website portofolio interaktif dengan Three.js, animasi scroll, dan efek partikel bintang.</p>
+          <div class="card-tags"><span>Three.js</span><span>JavaScript</span><span>CSS</span></div>
+          <a href="#" class="card-link">Lihat Projek →</a>
+        </div>
+        <div class="card" data-sound="hover">
+          <div class="card-number">02</div>
+          <div class="card-icon">🛒</div>
+          <h3>Toko Online</h3>
+          <p>Aplikasi e-commerce dengan fitur keranjang belanja, filter produk, dan sistem pembayaran.</p>
+          <div class="card-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          <a href="#" class="card-link">Lihat Projek →</a>
+        </div>
+        <div class="card" data-sound="hover">
+          <div class="card-number">03</div>
+          <div class="card-icon">📊</div>
+          <h3>Dashboard Data</h3>
+          <p>Visualisasi data interaktif dengan grafik dan chart yang bisa difilter secara realtime.</p>
+          <div class="card-tags"><span>Chart.js</span><span>API</span><span>JavaScript</span></div>
+          <a href="#" class="card-link">Lihat Projek →</a>
+        </div>
+        <div class="card" data-sound="hover">
+          <div class="card-number">04</div>
+          <div class="card-icon">🎵</div>
+          <h3>Music Visualizer</h3>
+          <p>Visualisasi musik realtime menggunakan Web Audio API dan Canvas dengan efek partikel.</p>
+          <div class="card-tags"><span>Web Audio API</span><span>Canvas</span><span>JS</span></div>
+          <a href="#" class="card-link">Lihat Projek →</a>
+        </div>
+        <div class="card" data-sound="hover">
+          <div class="card-number">05</div>
+          <div class="card-icon">🤖</div>
+          <h3>AI Chatbot</h3>
+          <p>Chatbot berbasis AI yang terintegrasi dengan API untuk menjawab pertanyaan pengguna.</p>
+          <div class="card-tags"><span>React</span><span>API</span><span>Node.js</span></div>
+          <a href="#" class="card-link">Lihat Projek →</a>
+        </div>
+        <div class="card" data-sound="hover">
+          <div class="card-number">06</div>
+          <div class="card-icon">📱</div>
+          <h3>App Cuaca</h3>
+          <p>Aplikasi cuaca dengan tampilan modern, prakiraan 7 hari, dan deteksi lokasi otomatis.</p>
+          <div class="card-tags"><span>React</span><span>OpenWeather</span><span>CSS</span></div>
+          <a href="#" class="card-link">Lihat Projek →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="section-eyebrow">✦ Perjalanan</div>
+      <h2 class="section-title">Pengalaman</h2>
+      <p class="section-sub">Karir dan pendidikan saya</p>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2024 - Sekarang</span>
+            <h3>Frontend Developer</h3>
+            <p class="timeline-place">PT. Teknologi Maju · Full-time</p>
+            <p>Membangun antarmuka web modern menggunakan React dan Three.js.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2023 - 2024</span>
+            <h3>UI/UX Designer & Developer</h3>
+            <p class="timeline-place">Startup Digital · Freelance</p>
+            <p>Merancang dan mengembangkan desain UI untuk berbagai klien startup.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2022 - 2023</span>
+            <h3>Web Developer Intern</h3>
+            <p class="timeline-place">CV. Kreasi Digital · Magang</p>
+            <p>Mengembangkan fitur frontend dan belajar best practices web profesional.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2019 - 2023</span>
+            <h3>S1 Teknik Informatika</h3>
+            <p class="timeline-place">Universitas Teknologi · IPK 3.8</p>
+            <p>Lulus Cumlaude. Aktif di himpunan mahasiswa dan komunitas coding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-eyebrow">✦ Kontak</div>
+      <h2 class="section-title">Hubungi Saya</h2>
+      <p class="section-sub">Terbuka untuk kolaborasi dan peluang baru</p>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div><p class="contact-label">Email</p><a href="mailto:arka@email.com">arka@email.com</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <div><p class="contact-label">LinkedIn</p><a href="#" target="_blank">linkedin.com/in/arka</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">🐙</span>
+            <div><p class="contact-label">GitHub</p><a href="#" target="_blank">github.com/arka</a></div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div><p class="contact-label">Lokasi</p><span>Jakarta, Indonesia</span></div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label>Nama</label>
+            <input type="text" placeholder="Nama kamu" required>
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="email@kamu.com" required>
+          </div>
+          <div class="form-group">
+            <label>Pesan</label>
+            <textarea rows="4" placeholder="Tulis pesanmu di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim Pesan ✦</button>
+          <p id="form-success" style="display:none; color:var(--gold); margin-top:12px;">✅ Pesan terkirim! Saya akan membalas segera.</p>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 <span style="color:var(--gold)">Arka Satya Andipa</span> · Dibuat dengan ❤️ & Three.js</p>
+    </footer>
+
+  </main>
+
+  <!-- Toast notifikasi -->
+  <div id="toast"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
